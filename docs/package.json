@@ -4,8 +4,8 @@
   "private": true,
   "scripts": {
     "docusaurus": "docusaurus",
-    "start": "rm -rf ./docs/api && docusaurus start",
-    "build": "make vercel-build",
+    "start": "node init && rm -rf ./docs/api && docusaurus start",
+    "build": "node init && make vercel-build",
     "swizzle": "docusaurus swizzle",
     "deploy": "docusaurus deploy",
     "clear": "docusaurus clear",

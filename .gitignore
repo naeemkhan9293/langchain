@@ -1,5 +1,4 @@
 .vs/
-.vscode/
 .idea/
 # Byte-compiled / optimized / DLL files
 __pycache__/
@@ -114,7 +113,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .envrc
 .venv*
 venv*
@@ -184,3 +182,4 @@ docs/docs/templates
 
 prof
 virtualenv/
+config.bat
